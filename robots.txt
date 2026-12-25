@@ -6,3 +6,10 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://tls-sanxia.github.io/tls.sanxia/sitemap.xml
+Sitemap: https://tls-sanxia.github.io/carrie-english/sitemap.xml
+Sitemap: https://tls-sanxia.github.io/yangshuo-math/sitemap.xml
+Sitemap: https://tls-sanxia.github.io/tianlong-one-on-one/sitemap.xml
+Sitemap: https://tls-sanxia.github.io/sanxia-guide/sitemap.xml
+Sitemap: https://tls-sanxia.github.io/tianlong-story/sitemap.xml
